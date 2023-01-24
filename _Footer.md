@@ -2,9 +2,11 @@ https://imgur.com/gallery/hxugIVg
 
 https://imgur.com/gallery/Y1CM2eg
 
+
 A game where you type lyrics of a song to the beat.
 
 Originally designed for steno, although QWERTY is accepted now.
+
 
 Concepts:
 - Main menu screen, bouncing box in background
@@ -15,5 +17,6 @@ Concepts:
 - Bar on top fills to signify duration of event
 - Score is based on accuracy
 - Display score when done
+
 
 All to be completed on Jan 25 2023
