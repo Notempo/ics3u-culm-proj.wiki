@@ -1,4 +1,5 @@
 https://imgur.com/gallery/hxugIVg
+https://imgur.com/gallery/Y1CM2eg
 
 A game where you type lyrics of a song to the beat.
 Originally designed for steno, although QWERTY is accepted now.
